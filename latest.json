@@ -1,0 +1,10 @@
+{
+  "app": "TAVRYNT",
+  "packageName": "com.tavrynt.app",
+  "latestVersionCode": 4,
+  "latestVersionName": "0.4.0",
+  "releaseTag": "apk-latest",
+  "releaseApi": "https://api.github.com/repos/abu600x-create/tavrynt-releases/releases/tags/apk-latest",
+  "apkAssetPattern": "TAVRYNT-{version}.apk",
+  "channel": "stable"
+}
