@@ -1,10 +1,11 @@
 {
   "app": "TAVRYNT",
   "packageName": "com.tavrynt.app",
-  "latestVersionCode": 4,
-  "latestVersionName": "0.4.0",
+  "latestVersionCode": 5,
+  "latestVersionName": "0.5.0",
   "releaseTag": "apk-latest",
   "releaseApi": "https://api.github.com/repos/abu600x-create/tavrynt-releases/releases/tags/apk-latest",
   "apkAssetPattern": "TAVRYNT-{version}.apk",
-  "channel": "stable"
+  "channel": "stable",
+  "releaseNotes": "Neutral Android dark interface and initial project-owned from-scratch Transformer training baseline. No trained model checkpoint is included."
 }
